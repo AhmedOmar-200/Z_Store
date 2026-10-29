@@ -22,11 +22,19 @@ namespace Z_Store.Infrastructure.Data.E_Engine
             entity.Property(a => a.StoreQuantity).IsRequired();
 
             entity.Property(a => a.EngineCapacity).IsRequired().HasPrecision(18, 4);
+            entity.Property(a => a.FuelId).IsRequired();
 
             entity.Property(a => a.Notes).HasMaxLength(1000);
 
             entity.Property(a => a.InventoryQuantity).IsRequired();
             entity.Property(a => a.StoreQuantity).IsRequired();
+            #endregion
+
+            #region Relatioships
+            entity.HasOne(a => a.Fuel)
+                .WithMany(a => a.Engines)
+                    .HasForeignKey(a => a.FuelId)
+                        .OnDelete(DeleteBehavior.Restrict);
             #endregion
         }
     }

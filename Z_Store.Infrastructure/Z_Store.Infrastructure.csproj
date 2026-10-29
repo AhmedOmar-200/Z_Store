@@ -9,6 +9,7 @@
   <ItemGroup>
     <Folder Include="Data\E_Order\" />
     <Folder Include="Data\E_Invoice\" />
+    <Folder Include="Data\E_Payment\" />
   </ItemGroup>
 
   <ItemGroup>

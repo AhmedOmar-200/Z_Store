@@ -18,7 +18,7 @@ namespace Z_Store.Core.Entities.E_Product
         public int StoreQuantity { get; set; }
 
         public decimal Price { get; set; }
-        public decimal? Offer { get; set; }
+        public decimal? Discount { get; set; }
 
 
         public Guid CategoryId { get; set; }

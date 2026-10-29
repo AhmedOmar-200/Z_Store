@@ -2,7 +2,7 @@
 {
     public enum EngineStorage
     {
-        مخزن = 1,
-        محل = 2,
+        Inventory = 1,
+        Store = 2,
     }
 }

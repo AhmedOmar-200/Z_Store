@@ -23,6 +23,9 @@ namespace Z_Store.Core.Entities.E_Engine
 
         public string? Notes { get; set; }
 
+        public Guid FuelId { get; set; }
+        public virtual Fuel? Fuel { get; set; }
+
         public virtual ICollection<ModelYear> ModelYears { get; set; }
         public virtual ICollection<EngineUnit> EngineUnits { get; set; }
     }

@@ -7,7 +7,6 @@ namespace Z_Store.Core.Entities.E_Payment
     public class Payment : BaseEntity
     {
         public decimal TotalPrice { get; set; }
-        public decimal? Offer { get; set; }
 
         public Guid OrderId { get; set; }
         public virtual Order? Order { get; set; }

@@ -2,8 +2,8 @@
 {
     public enum EngineState
     {
-        جديد = 1,
-        مستعمل = 2,
-        استيراد = 3, 
+        New = 1,
+        Used = 2,
+        Imported = 3, 
     }
 }
